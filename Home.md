@@ -19,12 +19,15 @@ The S&P 500 Insights: Interactive Stock Analysis Dashboard is designed to provid
 ### **1.Features**
 
 **1. Stock Selection **
+
 Select from a wide array of S&P 500 stocks via a dropdown menu.
 
 **2. Customizable Time Intervals**
+
 Set data intervals to daily, weekly, or monthly to suit your analysis needs.
 
 **3. Date Range Picker**
+
 Choose a specific date range to analyze stock trends over a custom time frame.
 
 **4. Key Performance Indicators (KPIs)**
@@ -46,8 +49,7 @@ Relative Strength Index (RSI): Identifies overbought or oversold conditions in t
 
 MACD and Signal Line: Provides potential buy/sell signals based on MACD divergence.
 
-
-**###2.Project Structure**
+###**2.Project Structure**
 
 Here's an overview of the project's directory:
 
@@ -55,8 +57,7 @@ app.py: Main application file containing the Dash app layout, callback functions
 requirements.txt: Lists the necessary Python libraries to install for running the app.
 Procfile (optional): Specifies start command for deployment on platforms like Render.
 
-
-**###3.Usage**
+### **3.Usage**
 
 **Stock Selection**
 
@@ -76,7 +77,6 @@ KPIs: Track real-time metrics like current price, previous close, volume average
 Moving Averages: View short- and long-term price trends using 20, 50, 100, and 200-day averages.
 Volume Analysis: Compare daily and average trading volumes.
 RSI and MACD: Use RSI for overbought/oversold signals and MACD divergence for buy/sell recommendations.
-
 
 ### **4.Technical Analysis Details**
 
@@ -109,7 +109,7 @@ MACD Divergence: When MACD crosses the signal line, it suggests potential buy or
 Add screenshots of your dashboard in action here, showcasing key features like stock selection, KPIs, and technical indicators.
 
 
-**###6.Acknowledgments**
+###**6.Acknowledgments**
 
 Data: Sourced from Yahoo Finance via the yfinance library.
 Technologies: Built using Dash, Plotly, and Python.
