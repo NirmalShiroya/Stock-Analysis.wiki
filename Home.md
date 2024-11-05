@@ -47,9 +47,9 @@ The S&P 500 Insights: Interactive Stock Analysis Dashboard is designed to provid
 
 Here's an overview of the project's directory:-
 
-app.py: Main application file containing the Dash app layout, callback functions, and real-time data retrieval.
-requirements.txt: Lists the necessary Python libraries to install for running the app.
-Procfile (optional): Specifies start command for deployment on platforms like Render.
+* app.py: Main application file containing the Dash app layout, callback functions, and real-time data retrieval.
+* requirements.txt: Lists the necessary Python libraries to install for running the app.
+* Procfile (optional): Specifies start command for deployment on platforms like Render.
 
 ### **3.Usage**
 
@@ -62,8 +62,11 @@ Procfile (optional): Specifies start command for deployment on platforms like Re
 **Analyze KPIs and Technical Indicators** :-
 
 KPIs: Track real-time metrics like current price, previous close, volume average, and buy/sell calls.
+
 Moving Averages: View short- and long-term price trends using 20, 50, 100, and 200-day averages.
+
 Volume Analysis: Compare daily and average trading volumes.
+
 RSI and MACD: Use RSI for overbought/oversold signals and MACD divergence for buy/sell recommendations.
 
 ### **4.Technical Analysis Details**
@@ -71,6 +74,7 @@ RSI and MACD: Use RSI for overbought/oversold signals and MACD divergence for bu
 **Moving Averages** :-Moving averages smooth out price data, making it easier to identify trends. This project includes:
 
 20-day Moving Average: Short-term trend indicator.
+
 50-day, 100-day, and 200-day Moving Averages: Used for medium to long-term trend analysis.
 
 **Volume Trends** :- Volume moving averages provide insights into trading activity and market momentum.
@@ -78,6 +82,7 @@ RSI and MACD: Use RSI for overbought/oversold signals and MACD divergence for bu
 **Relative Strength Index (RSI)** :- RSI is a momentum oscillator that identifies overbought or oversold market conditions:
 
 RSI > 70: Overbought (potential sell signal)
+
 RSI < 30: Oversold (potential buy signal)
 
 **MACD and Signal Line** :- MACD (Moving Average Convergence Divergence) helps to signal trend reversals:
