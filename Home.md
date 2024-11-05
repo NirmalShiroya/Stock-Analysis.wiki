@@ -49,7 +49,7 @@ Relative Strength Index (RSI): Identifies overbought or oversold conditions in t
 
 MACD and Signal Line: Provides potential buy/sell signals based on MACD divergence.
 
-###**2.Project Structure**
+### **2.Project Structure**
 
 Here's an overview of the project's directory:
 
@@ -106,10 +106,12 @@ MACD Divergence: When MACD crosses the signal line, it suggests potential buy or
 
 ### **5.Projectlink & Screenshots**
 
-Add screenshots of your dashboard in action here, showcasing key features like stock selection, KPIs, and technical indicators.
+https://stock-analysis-p72s.onrender.com/
 
 
-###**6.Acknowledgments**
+![Python_Dashboard_Web](https://github.com/user-attachments/assets/d57ae61c-5db9-4214-9e12-a6e54e1ed4ba)
+
+### **6.Acknowledgments**
 
 Data: Sourced from Yahoo Finance via the yfinance library.
 Technologies: Built using Dash, Plotly, and Python.
